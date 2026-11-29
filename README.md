@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-<h3>Stop leaking secrets in your logs and AI prompts.</h3>
+<h3>Find and mask secrets and personal data in logs, errors and AI prompts.</h3>
 
 <p>
   <a href="https://www.npmjs.com/package/invisbl"><img src="https://img.shields.io/npm/v/invisbl?color=blue" alt="npm version"></a>
@@ -49,7 +49,7 @@ redact("Stripe failed for sk_live_51Hx… user ravi@acme.in")
 ## ✨ Features
 
 - 🎯 **Smart detection**: finds API keys, tokens, passwords, cards and emails by how they look, not by key names
-- 🇮🇳 **India pack**: detects Aadhaar, PAN, GSTIN, UPI IDs and Indian phone numbers
+- 🆔 **India pack**: detects Aadhaar, PAN, GSTIN, UPI IDs and Indian phone numbers
 - ✅ **Few false alarms**: checksums and smart rules leave harmless values like `max_tokens` untouched
 - 🧩 **Strings and objects**: deep redaction of objects, arrays, Maps, Sets and Errors
 - 🤖 **AI-ready**: `protect()` hides values before a prompt is sent, `restore()` brings them back

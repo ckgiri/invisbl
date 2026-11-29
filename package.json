@@ -1,7 +1,7 @@
 {
   "name": "invisbl",
   "version": "1.0.0",
-  "description": "Stop leaking secrets in logs and AI prompts. One function masks API keys, passwords, cards, emails and Indian IDs (Aadhaar, PAN, UPI), found by how they look. Zero dependencies.",
+  "description": "A lightweight, zero-dependency utility to find and mask API keys, passwords, card numbers, emails and Indian IDs (Aadhaar, PAN, UPI) in logs, errors and AI prompts.",
   "keywords": [
     "redact",
     "redaction",
