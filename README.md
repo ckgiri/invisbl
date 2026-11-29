@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-<h3>Redact secrets and personal data from logs, errors and LLM prompts.</h3>
+<h3>Keep API keys, passwords and personal data out of your logs and AI prompts.</h3>
 
 <p>
   <a href="https://www.npmjs.com/package/invisbl"><img src="https://img.shields.io/npm/v/invisbl?color=blue" alt="npm version"></a>
@@ -39,7 +39,7 @@
   </picture>
 </p>
 
-**invisbl** finds and masks sensitive data in strings and objects: API keys, tokens, passwords, card numbers, emails, phone numbers and Indian IDs. It recognizes secrets by **what they look like**, wherever they appear: a JSON field, a plain log line, an error message or a URL.
+**invisbl** spots API keys, passwords, card numbers, emails, phone numbers and Indian IDs (Aadhaar, PAN, UPI) by **how they look**, and masks them. Give it any text or object: a log line, an error, a JSON payload or an AI prompt.
 
 ## Features
 

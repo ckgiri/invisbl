@@ -1,7 +1,7 @@
 {
   "name": "invisbl",
   "version": "1.0.0",
-  "description": "Redact secrets and personal data from logs, errors and LLM prompts. Finds API keys, tokens, passwords, cards, emails, phone numbers and Indian IDs (Aadhaar, PAN, UPI, GSTIN) by what they look like, not just by key name. Strings and objects, zero dependencies.",
+  "description": "Hide API keys, passwords, card numbers and personal data in logs, errors and AI prompts. Spots secrets by how they look, not just by key name. India pack: Aadhaar, PAN, UPI, GSTIN. Zero dependencies.",
   "keywords": [
     "redact",
     "redaction",
@@ -22,7 +22,10 @@
     "gdpr",
     "llm",
     "prompt",
-    "invisible-characters"
+    "invisible-characters",
+    "ai",
+    "nextjs",
+    "react"
   ],
   "license": "MIT",
   "author": "CK Giri <ckgdev@gmail.com>",
