@@ -1,7 +1,7 @@
 {
   "name": "invisbl",
   "version": "1.0.0",
-  "description": "Hide API keys, passwords, card numbers and personal data in logs, errors and AI prompts. Spots secrets by how they look, not just by key name. India pack: Aadhaar, PAN, UPI, GSTIN. Zero dependencies.",
+  "description": "Stop leaking secrets in logs and AI prompts. One function masks API keys, passwords, cards, emails and Indian IDs (Aadhaar, PAN, UPI), found by how they look. Zero dependencies.",
   "keywords": [
     "redact",
     "redaction",

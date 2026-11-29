@@ -7,7 +7,7 @@
   </picture>
 </a>
 
-<h3>Keep API keys, passwords and personal data out of your logs and AI prompts.</h3>
+<h3>Stop leaking secrets in your logs and AI prompts.</h3>
 
 <p>
   <a href="https://www.npmjs.com/package/invisbl"><img src="https://img.shields.io/npm/v/invisbl?color=blue" alt="npm version"></a>
@@ -39,18 +39,25 @@
   </picture>
 </p>
 
-**invisbl** spots API keys, passwords, card numbers, emails, phone numbers and Indian IDs (Aadhaar, PAN, UPI) by **how they look**, and masks them. Give it any text or object: a log line, an error, a JSON payload or an AI prompt.
+**invisbl** is a lightweight, zero-dependency utility for finding and masking sensitive data in strings and objects. Perfect for logging, error reporting and AI prompts, without exposing API keys, tokens, passwords, card numbers, emails or personal IDs.
 
-## Features
+```js
+redact("Stripe failed for sk_live_51Hx… user ravi@acme.in")
+// → "Stripe failed for [STRIPE_KEY] user [EMAIL]"
+```
 
-- **Detects by value**: 36 detectors for API keys, tokens, private keys, passwords, emails, cards, phone numbers and IBANs, anywhere in the text.
-- **India pack**: Aadhaar, PAN, GSTIN, UPI IDs and Indian phone numbers.
-- **Few false alarms**: checksums (Luhn, Verhoeff, GSTIN, IBAN), randomness checks, and rules that leave names like `max_tokens` alone.
-- **Strings and objects**: deep redaction of objects, arrays, Maps, Sets and Errors, including circular references. Your input is never changed.
-- **Ready for LLMs**: `protect()` swaps values for placeholders before a prompt is sent; `restore()` puts them back in the reply.
-- **Configurable**: four mask styles, allowlists, confidence levels and custom detectors.
-- **Fast and safe**: about 80,000 log lines a second, bounded patterns that can't be made to hang, and it never throws.
-- **Zero dependencies**: Node.js 18+, browsers, Deno, Bun and edge runtimes. ESM and CommonJS, with TypeScript types.
+## ✨ Features
+
+- 🎯 **Smart detection**: finds API keys, tokens, passwords, cards and emails by how they look, not by key names
+- 🇮🇳 **India pack**: detects Aadhaar, PAN, GSTIN, UPI IDs and Indian phone numbers
+- ✅ **Few false alarms**: checksums and smart rules leave harmless values like `max_tokens` untouched
+- 🧩 **Strings and objects**: deep redaction of objects, arrays, Maps, Sets and Errors
+- 🤖 **AI-ready**: `protect()` hides values before a prompt is sent, `restore()` brings them back
+- ⚡ **High performance**: handles about 80,000 log lines per second on one core
+- 🔧 **Customizable**: mask styles, allowlists and your own detectors
+- 🛡️ **Type-safe**: full TypeScript types, and it never throws
+- 📦 **Zero dependencies**: lightweight, with nothing else to install
+- 🌐 **Universal**: works in Node.js, browsers, Deno, Bun and edge runtimes, as ES modules or CommonJS
 
 ## Installation
 
