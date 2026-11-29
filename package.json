@@ -66,7 +66,8 @@
     "bench": "npm run build && node scripts/benchmark.mjs",
     "prepublishOnly": "npm run typecheck && npm test && npm run build",
     "release": "npm version patch && git push --follow-tags",
-    "release:minor": "npm version minor && git push --follow-tags"
+    "release:minor": "npm version minor && git push --follow-tags",
+    "release:major": "npm version major && git push --follow-tags"
   },
   "devDependencies": {
     "@types/node": "^20.14.0",

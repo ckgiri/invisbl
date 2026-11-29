@@ -80,7 +80,12 @@ npm run bench      # accuracy and speed on realistic log lines
 
 ## Releases
 
-Maintainers release by running `npm run release`, which bumps the version and pushes a tag; GitHub Actions then publishes to npm with provenance.
+Releases are automatic. When a push to `main` carries a version that isn't on npm yet, GitHub Actions runs the checks, publishes to npm with provenance, tags the commit and creates a GitHub release.
+
+To release, a maintainer:
+
+1. Adds a section for the new version at the top of [CHANGELOG.md](CHANGELOG.md), e.g. `## 1.0.1`. It becomes the release notes.
+2. Runs `npm run release` (patch), `npm run release:minor` or `npm run release:major`, which bumps the version and pushes.
 
 ## Code of conduct
 
