@@ -1,0 +1,32 @@
+name: False alarm
+description: Something was masked that isn't sensitive.
+title: "False alarm: "
+labels: ["false positive"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks! False alarms matter as much as missed secrets, because they make logs harder to read.
+  - type: textarea
+    id: input
+    attributes:
+      label: Example input
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What invisbl returned
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it isn't sensitive
+      placeholder: e.g. it's an order number, a version string, a public ID
+  - type: input
+    id: version
+    attributes:
+      label: invisbl version
+      placeholder: e.g. 1.0.0

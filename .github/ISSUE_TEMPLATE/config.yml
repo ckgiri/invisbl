@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a vulnerability privately
+    url: https://github.com/ckgiri/invisbl/security/advisories/new
+    about: Please don't report security problems in public issues.
+  - name: Questions and ideas
+    url: https://github.com/ckgiri/invisbl/discussions
+    about: Ask how to use invisbl, or share an idea before opening an issue.
