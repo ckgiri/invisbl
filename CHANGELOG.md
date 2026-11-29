@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.1.0
+
+No changes to how the library behaves; upgrading is safe.
+
+- New npm description and keywords (`ai`, `nextjs`, `react`), so invisbl is easier to find.
+- README: clearer intro, feature list and examples, with a new logo and screenshots.
+- Releases are now published automatically from GitHub Actions, with npm provenance.
+
 ## 1.0.0
 
 First stable release. invisbl finds secrets and personal data by what they look like and masks them in strings and objects.

@@ -1,6 +1,6 @@
 {
   "name": "invisbl",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "A lightweight, zero-dependency utility to find and mask API keys, passwords, card numbers, emails and Indian IDs (Aadhaar, PAN, UPI) in logs, errors and AI prompts.",
   "keywords": [
     "redact",
